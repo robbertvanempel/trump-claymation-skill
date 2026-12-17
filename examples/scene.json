@@ -1,0 +1,29 @@
+{
+  "title": "Te veel tabbladen",
+  "shots": [
+    {
+      "camera": "medium",
+      "look": "screen",
+      "gesture": "type",
+      "mood": "proud",
+      "hold": 0.5
+    },
+    {
+      "camera": "screen",
+      "screen": "You have 137 tabs open.",
+      "nl": "Je hebt 137 tabbladen open.",
+      "hold": 1.25
+    },
+    {
+      "camera": "close",
+      "look": "lens",
+      "gesture": "point",
+      "mood": "doubt",
+      "hold": 0.75
+    }
+  ],
+  "outro": {
+    "lines": ["Een record.", "Ook voor de ventilator."],
+    "duration": 3.75
+  }
+}
